@@ -1,0 +1,5 @@
+cài các thư viện tkinter,sys,pygame_menu,pygame,subprocess
+chạy file main_menu.py
+test chơi với ai chạy file gui.py
+test chơi  pvp chạy file gui.py
+python -m src.main_menu
